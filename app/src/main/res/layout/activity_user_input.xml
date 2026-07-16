@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <EditText
+                android:id="@+id/etAge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Yaş"
+                android:inputType="number" />
+
+            <EditText
+                android:id="@+id/etGender"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Cinsiyet (Erkek/Kadın)" />
+
+            <EditText
+                android:id="@+id/etHeight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Boy (cm)"
+                android:inputType="number" />
+
+            <EditText
+                android:id="@+id/etWeight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Kilo (kg)"
+                android:inputType="number" />
+
+            <EditText
+                android:id="@+id/etChronicDiseases"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Kronik hastalıklar (virgülle ayırarak)" />
+
+            <CheckBox
+                android:id="@+id/cbVegetarian"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Vejetaryenim" />
+
+            <Spinner
+                android:id="@+id/spinnerGoal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:prompt="@string/user_goal_prompt"
+                />
+
+            <CheckBox
+                android:id="@+id/cbSeasonal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mevsim meyve/sebzeleri tercih ederim"
+                android:layout_marginTop="8dp" />
+
+            <EditText
+                android:id="@+id/etFoodRestrictions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Yemediğin şeyler (virgülle ayırarak)" />
+
+            <EditText
+                android:id="@+id/etAllergies"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Alerjilerin (virgülle ayırarak)" />
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kaydet"
+                android:layout_marginTop="16dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</layout>

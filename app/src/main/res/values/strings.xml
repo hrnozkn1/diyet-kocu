@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">YapayZekaDestekliDiyetUygulamasi</string>
+    <string-array name="goals">
+        <item>Kilo vermek</item>
+        <item>Kilo almak</item>
+        <item>Kiloyu korumak</item>
+        <item>Kas kütlesi arttırmak</item>
+    </string-array>
+        <string name="user_goal_prompt">Hedefin nedir?</string>
+
+</resources>
